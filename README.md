@@ -1,0 +1,17 @@
+# CatSuite
+
+Des applications pour les techniciens du spectacle, sur Windows et Mac.
+
+| Application | Pour |
+|---|---|
+| **PAWS** | la répartition électrique : armoires, câblage, patch DMX, étiquettes |
+| **WHISKERS** | le réseau : synoptique, surveillance, racks, flux Art-Net et sACN |
+| **TAILS** | le chargement des camions : plan 3D, déroulé, arrimage, étiquettes |
+| **CATALOG** | le dossier technique de tournée, de la page de garde au dernier plan |
+| **PURR** | le partage de clés USB de licence entre deux PC (Windows seulement) |
+
+**Les premières versions arrivent bientôt.** Elles seront à télécharger dans la rubrique « Releases » de cette page.
+
+---
+
+Logiciels propriétaires, tous droits réservés. Le code source n'est pas publié.
