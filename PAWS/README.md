@@ -12,7 +12,7 @@
 |---|---|
 | `PAWS-…-installation.exe` | Windows 10 et 11 : s'installe pour ton compte, sans droits d'administrateur |
 | `PAWS-…-portable.exe` | Windows 10 et 11 : un seul fichier, à lancer directement, même depuis une clé USB |
-| `PAWS-…-mac-AppleSilicon.zip` | Mac à puce Apple (M1 et suivantes), macOS 12 ou plus récent *(bientôt)* |
+| `PAWS-…-mac-AppleSilicon.zip` | Mac à puce Apple (M1 et suivantes), macOS 12 ou plus récent |
 
 Le programme n'est pas signé, le système prévient donc à la première ouverture :
 - **Windows** : « Informations complémentaires », puis « Exécuter quand même » ;
@@ -35,7 +35,7 @@ Au démarrage, PAWS regarde sur cette page si une version plus récente existe. 
 
 ## In English
 
-PAWS plans show power distribution: distros, cabling, looms, DMX patch and labels. Windows (Apple Silicon Mac coming soon), interface in French and English. [Download PAWS](https://github.com/lightman-hub/CatSuite/releases/tag/paws-v3.6.0).
+PAWS plans show power distribution: distros, cabling, looms, DMX patch and labels. Windows and Apple Silicon Mac, interface in French and English. [Download PAWS](https://github.com/lightman-hub/CatSuite/releases/tag/paws-v3.6.0).
 
 ---
 
