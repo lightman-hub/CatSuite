@@ -4,7 +4,7 @@ Des applications pour les techniciens du spectacle, sur Windows et Mac.
 
 | Application | Pour |
 |---|---|
-| **PAWS** | la répartition électrique : armoires, câblage, patch DMX, étiquettes |
+| **[PAWS](PAWS/)** | la répartition électrique : armoires, câblage, patch DMX, étiquettes |
 | **[WHISKERS](whiskers/)** | le réseau : synoptique, surveillance, racks, flux Art-Net et sACN |
 | **[TAILS](TAILS/)** | le chargement des camions : plan 3D, déroulé, arrimage, étiquettes |
 | **[CATALOG](catalog/)** | le dossier technique de tournée, de la page de garde au dernier plan |
