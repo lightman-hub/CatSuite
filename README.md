@@ -10,7 +10,7 @@ Des applications pour les techniciens du spectacle, sur Windows et Mac.
 | **[CATALOG](catalog/)** | le dossier technique de tournée, de la page de garde au dernier plan |
 | **[PURR](PURR/)** | le partage de clés USB de licence entre deux PC (Windows seulement) |
 
-**Les premières versions arrivent bientôt.** Elles seront à télécharger dans la rubrique « Releases » de cette page.
+**Toutes les applications sont à télécharger dans la rubrique « [Releases](https://github.com/lightman-hub/CatSuite/releases) » de cette page.**
 
 ---
 
