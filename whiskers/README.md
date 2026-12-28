@@ -6,13 +6,13 @@ Le réseau d'un spectacle, dessiné, surveillé et configuré au même endroit.
 
 ## Télécharger
 
-**[Toutes les versions de WHISKERS](https://github.com/lightman-hub/CatSuite/releases?q=whiskers-v&expanded=true)** : prends la première de la liste.
+**[Télécharger WHISKERS 1.2.0](https://github.com/lightman-hub/CatSuite/releases/tag/whiskers-v1.2.0)**, dans la rubrique « Assets » en bas de la page.
 
 | Fichier | Pour |
 |---|---|
 | `WHISKERS-…-installation.exe` | Windows 10 et 11 : s'installe pour ton compte, sans droits d'administrateur |
 | `WHISKERS-…-portable.exe` | Windows 10 et 11 : un seul fichier, à lancer directement, même depuis une clé USB |
-| `WHISKERS-…-mac-AppleSilicon.zip` | Mac à puce Apple (M1 et suivantes), macOS 12 ou plus récent *(bientôt)* |
+| `WHISKERS-…-mac-AppleSilicon.zip` | Mac à puce Apple (M1 et suivantes), macOS 12 ou plus récent |
 
 Le programme n'est pas signé, le système prévient donc à la première ouverture :
 - **Windows** : « Informations complémentaires », puis « Exécuter quand même » ;
@@ -38,7 +38,7 @@ Les projets restent sur ton ordinateur, et les mots de passe des équipements y 
 
 ## In English
 
-WHISKERS draws, monitors and configures show networks: diagram, racks, SNMP monitoring, Art-Net and sACN reception and routing, switch and node configuration. Windows and Apple Silicon Mac, interface in French and English. WHISKERS offers its own signed updates at startup, never without asking. [Download](https://github.com/lightman-hub/CatSuite/releases?q=whiskers-v&expanded=true).
+WHISKERS draws, monitors and configures show networks: diagram, racks, SNMP monitoring, Art-Net and sACN reception and routing, switch and node configuration. Windows and Apple Silicon Mac, interface in French and English. WHISKERS offers its own signed updates at startup, never without asking. [Download](https://github.com/lightman-hub/CatSuite/releases/tag/whiskers-v1.2.0).
 
 ---
 

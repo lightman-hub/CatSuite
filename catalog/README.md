@@ -6,7 +6,7 @@ Le dossier technique d'une tournée, de la page de garde au dernier plan.
 
 ## Télécharger
 
-**[Toutes les versions de CATALOG](https://github.com/lightman-hub/CatSuite/releases?q=catalog-v&expanded=true)** (la plus récente est en haut)
+**[Télécharger CATALOG 1.4.0](https://github.com/lightman-hub/CatSuite/releases/tag/catalog-v1.4.0)**, dans la rubrique « Assets » en bas de la page.
 
 | Fichier | Pour |
 |---|---|
@@ -38,7 +38,7 @@ Rien n'est envoyé sur toi ni sur tes dossiers, qui restent sur ton ordinateur. 
 
 ## In English
 
-CATALOG lays out touring technical packs: imported and annotated plots, DMX patch, network diagrams, lists, vector PDF export. Windows and Apple Silicon Mac, interface in French. [Download](https://github.com/lightman-hub/CatSuite/releases?q=catalog-v&expanded=true).
+CATALOG lays out touring technical packs: imported and annotated plots, DMX patch, network diagrams, lists, vector PDF export. Windows and Apple Silicon Mac, interface in French. [Download](https://github.com/lightman-hub/CatSuite/releases/tag/catalog-v1.4.0).
 
 ---
 
