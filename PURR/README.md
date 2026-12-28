@@ -6,7 +6,7 @@
 
 ## Télécharger
 
-**[Versions de PURR](https://github.com/lightman-hub/CatSuite/releases?q=purr-v&expanded=true)** : prends la première de la liste.
+**[Télécharger PURR 0.5.0](https://github.com/lightman-hub/CatSuite/releases/tag/purr-v0.5.0)**, dans la rubrique « Assets » en bas de la page.
 
 | Fichier | Pour |
 |---|---|
@@ -40,7 +40,7 @@ Quand l'accès par Internet est ouvert, la liaison passe si besoin par les relai
 
 ## In English
 
-PURR shares USB license dongles from one Windows PC to another, over a local network or the Internet, one user at a time. Interface in French. [Download PURR](https://github.com/lightman-hub/CatSuite/releases?q=purr-v&expanded=true).
+PURR shares USB license dongles from one Windows PC to another, over a local network or the Internet, one user at a time. Interface in French. [Download PURR](https://github.com/lightman-hub/CatSuite/releases/tag/purr-v0.5.0).
 
 ---
 
