@@ -6,13 +6,13 @@
 
 ## Télécharger
 
-**[Télécharger PAWS 3.6.0](https://github.com/lightman-hub/CatSuite/releases/tag/paws-v3.6.0)**, dans la rubrique « Assets » en bas de la page.
+**[Télécharger PAWS 3.7.0](https://github.com/lightman-hub/CatSuite/releases/tag/paws-v3.7.0)**, dans la rubrique « Assets » en bas de la page.
 
 | Fichier | Pour |
 |---|---|
 | `PAWS-…-installation.exe` | Windows 10 et 11 : s'installe pour ton compte, sans droits d'administrateur |
 | `PAWS-…-portable.exe` | Windows 10 et 11 : un seul fichier, à lancer directement, même depuis une clé USB |
-| `PAWS-…-mac-AppleSilicon.zip` | Mac à puce Apple (M1 et suivantes), macOS 12 ou plus récent |
+| `PAWS-…-mac-AppleSilicon.zip` | Mac à puce Apple (M1 et suivantes), macOS 12 ou plus récent *(3.7.0 bientôt, la [3.6.0](https://github.com/lightman-hub/CatSuite/releases/tag/paws-v3.6.0) en attendant)* |
 
 Le programme n'est pas signé, le système prévient donc à la première ouverture :
 - **Windows** : « Informations complémentaires », puis « Exécuter quand même » ;
@@ -26,16 +26,19 @@ Le programme n'est pas signé, le système prévient donc à la première ouvert
 - Câblage et torons, avec la liste de sortie du dépôt.
 - Patch DMX, import et export CSV.
 - Récapitulatif et étiquettes, imprimés directement ou enregistrés en PDF. Étiqueteuses Brother QL et DYMO LabelWriter.
-- Bibliothèque de plus de 830 appareils, import GDTF.
+- Bibliothèque de plus de 830 appareils, mise à jour à part, à laquelle tu ajoutes les tiens. Import GDTF.
+- Projets et bibliothèque où tu veux : ordinateur, clé USB, disque réseau.
 - Interface en français et en anglais.
 
 ## Mises à jour et vie privée
 
-Au démarrage, PAWS regarde sur cette page si une version plus récente existe. Rien n'est envoyé sur toi ni sur tes projets, et rien n'est téléchargé sans toi. Tu peux aussi chercher toi-même, ou couper ce contrôle, dans Paramètres > Mises à jour. Les projets restent sur ton ordinateur.
+Au démarrage, PAWS regarde sur cette page si une version ou une bibliothèque d'appareils plus récente existe. Rien n'est envoyé sur toi ni sur tes projets. Pour te montrer ce qui change, PAWS télécharge la nouvelle bibliothèque (environ 30 Ko), mais rien n'est installé sans toi. Tu peux aussi chercher toi-même, ou couper ce contrôle, dans Paramètres > Mises à jour.
+
+Les versions « bibliothèque » de la page de téléchargement sont pour PAWS lui-même : il n'y a rien à installer à la main. Les projets restent chez toi.
 
 ## In English
 
-PAWS plans show power distribution: distros, cabling, looms, DMX patch and labels. Windows and Apple Silicon Mac, interface in French and English. [Download PAWS](https://github.com/lightman-hub/CatSuite/releases/tag/paws-v3.6.0).
+PAWS plans show power distribution: distros, cabling, looms, DMX patch and labels. Windows and Apple Silicon Mac, interface in French and English. [Download PAWS](https://github.com/lightman-hub/CatSuite/releases/tag/paws-v3.7.0).
 
 ---
 
