@@ -12,7 +12,7 @@
 |---|---|
 | `PAWS-…-installation.exe` | Windows 10 et 11 : s'installe pour ton compte, sans droits d'administrateur |
 | `PAWS-…-portable.exe` | Windows 10 et 11 : un seul fichier, à lancer directement, même depuis une clé USB |
-| `PAWS-…-mac-AppleSilicon.zip` | Mac à puce Apple (M1 et suivantes), macOS 12 ou plus récent *(3.7.0 bientôt, la [3.6.0](https://github.com/lightman-hub/CatSuite/releases/tag/paws-v3.6.0) en attendant)* |
+| `PAWS-…-mac-AppleSilicon.zip` | Mac à puce Apple (M1 et suivantes), macOS 12 ou plus récent |
 
 Le programme n'est pas signé, le système prévient donc à la première ouverture :
 - **Windows** : « Informations complémentaires », puis « Exécuter quand même » ;
