@@ -6,13 +6,13 @@
 
 ## Télécharger
 
-**[Télécharger PAWS 3.7.0](https://github.com/lightman-hub/CatSuite/releases/tag/paws-v3.7.0)**, dans la rubrique « Assets » en bas de la page.
+**[Télécharger PAWS 3.7.1](https://github.com/lightman-hub/CatSuite/releases/tag/paws-v3.7.1)**, dans la rubrique « Assets » en bas de la page.
 
 | Fichier | Pour |
 |---|---|
-| `PAWS-…-installation.exe` | Windows 10 et 11 : s'installe pour ton compte, sans droits d'administrateur |
+| `PAWS-…-installation.exe` | Windows 10 et 11 : s'installe dans Program Files, ou dans le dossier de ton choix |
 | `PAWS-…-portable.exe` | Windows 10 et 11 : un seul fichier, à lancer directement, même depuis une clé USB |
-| `PAWS-…-mac-AppleSilicon.zip` | Mac à puce Apple (M1 et suivantes), macOS 12 ou plus récent |
+| `PAWS-…-mac-AppleSilicon.zip` | Mac à puce Apple (M1 et suivantes), macOS 12 ou plus récent *(3.7.1 bientôt, la [3.7.0](https://github.com/lightman-hub/CatSuite/releases/tag/paws-v3.7.0) en attendant)* |
 
 Le programme n'est pas signé, le système prévient donc à la première ouverture :
 - **Windows** : « Informations complémentaires », puis « Exécuter quand même » ;
@@ -38,7 +38,7 @@ Les versions « bibliothèque » de la page de téléchargement sont pour PAWS l
 
 ## In English
 
-PAWS plans show power distribution: distros, cabling, looms, DMX patch and labels. Windows and Apple Silicon Mac, interface in French and English. [Download PAWS](https://github.com/lightman-hub/CatSuite/releases/tag/paws-v3.7.0).
+PAWS plans show power distribution: distros, cabling, looms, DMX patch and labels. Windows and Apple Silicon Mac, interface in French and English. [Download PAWS](https://github.com/lightman-hub/CatSuite/releases/tag/paws-v3.7.1).
 
 ---
 
