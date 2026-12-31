@@ -6,11 +6,11 @@ Le dossier technique d'une tournée, de la page de garde au dernier plan.
 
 ## Télécharger
 
-**[Télécharger CATALOG 1.4.0](https://github.com/lightman-hub/CatSuite/releases/tag/catalog-v1.4.0)**, dans la rubrique « Assets » en bas de la page.
+**[Télécharger CATALOG 1.5.0](https://github.com/lightman-hub/CatSuite/releases/tag/catalog-v1.5.0)**, dans la rubrique « Assets » en bas de la page.
 
 | Fichier | Pour |
 |---|---|
-| `CATALOG-…-installation.exe` | Windows 10 et 11 : s'installe pour ton compte, sans droits d'administrateur |
+| `CATALOG-…-installation.exe` | Windows 10 et 11 : s'installe dans Program Files ; Windows demande l'autorisation |
 | `CATALOG-…-portable.exe` | Windows 10 et 11 : un seul fichier, à lancer directement, même depuis une clé USB |
 | `CATALOG-…-mac-AppleSilicon.zip` | Mac à puce Apple (M1 et suivantes), macOS 12 ou plus récent |
 
@@ -38,7 +38,7 @@ Rien n'est envoyé sur toi ni sur tes dossiers, qui restent sur ton ordinateur. 
 
 ## In English
 
-CATALOG lays out touring technical packs: imported and annotated plots, DMX patch, network diagrams, lists, vector PDF export. Windows and Apple Silicon Mac, interface in French. [Download](https://github.com/lightman-hub/CatSuite/releases/tag/catalog-v1.4.0).
+CATALOG lays out touring technical packs: imported and annotated plots, DMX patch, network diagrams, lists, vector PDF export. Windows and Apple Silicon Mac, interface in French. [Download](https://github.com/lightman-hub/CatSuite/releases/tag/catalog-v1.5.0).
 
 ---
 
